@@ -1,2 +1,3 @@
-# modern-file-sharing-u8v6
-Automated issue comment bot repository
+# Modern File Sharing U8V6
+
+Automated issue comment bot repository.
